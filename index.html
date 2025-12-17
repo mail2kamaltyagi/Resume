@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamal Tyagi - QA Manager & Test Automation Architect</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-bottom: 5px solid #e74c3c;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 8px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .header .title {
+            font-size: 1.1em;
+            color: #ecf0f1;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .header-contact {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.95em;
+        }
+
+        .header-contact span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 40px;
+        }
+
+        /* Professional Summary */
+        .summary-section {
+            background: linear-gradient(to right, #f8f9fa 0%, #e8eef5 100%);
+            padding: 25px;
+            border-left: 5px solid #2a5298;
+            margin-bottom: 35px;
+            border-radius: 4px;
+        }
+
+        .summary-section h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .summary-section h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background: #e74c3c;
+            border-radius: 2px;
+        }
+
+        .summary-section p {
+            color: #34495e;
+            line-height: 1.8;
+        }
+
+        .strengths {
+            margin-top: 15px;
+            color: #2a5298;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        /* Section Headers */
+        section {
+            margin-bottom: 35px;
+        }
+
+        section h2 {
+            color: #1e3c72;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2a5298;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        section h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background: #e74c3c;
+            border-radius: 2px;
+        }
+
+        /* Competencies Grid */
+        .competencies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .competency-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #2a5298;
+            transition: all 0.3s ease;
+        }
+
+        .competency-card:hover {
+            box-shadow: 0 4px 12px rgba(42, 82, 152, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .competency-card h3 {
+            color: #2a5298;
+            font-size: 1em;
+            margin-bottom: 12px;
+        }
+
+        .competency-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .competency-card li {
+            color: #34495e;
+            padding: 5px 0;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+
+        .competency-card li::before {
+            content: "▸";
+            color: #e74c3c;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+
+        /* Experience Section */
+        .experience-item {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .job-title {
+            color: #1e3c72;
+            font-size: 1.15em;
+            font-weight: 700;
+        }
+
+        .company {
+            color: #2a5298;
+            font-weight: 600;
+        }
+
+        .duration {
+            background: #e74c3c;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .role-subtitle {
+            color: #7f8c8d;
+            font-style: italic;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+
+        .experience-section-title {
+            color: #2a5298;
+            font-weight: 600;
+            font-size: 0.95em;
+            margin-top: 10px;
+            margin-bottom: 8px;
+        }
+
+        .experience-item ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 15px;
+        }
+
+        .experience-item li {
+            color: #34495e;
+            padding: 8px 0;
+            line-height: 1.6;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .experience-item li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #2a5298;
+            font-weight: bold;
+        }
+
+        .achievement-highlight {
+            background: #ecf0f1;
+            padding: 12px;
+            border-left: 3px solid #e74c3c;
+            margin-top: 12px;
+            border-radius: 3px;
+            font-size: 0.95em;
+            color: #2c3e50;
+        }
+
+        /* Technical Skills */
+        .tech-skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .skill-category strong {
+            color: #1e3c72;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        .skill-category p {
+            color: #34495e;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+
+        /* Education & Certifications */
+        .education-item, .cert-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .education-item strong, .cert-item strong {
+            color: #1e3c72;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .education-item em, .cert-item em {
+            color: #7f8c8d;
+            font-style: italic;
+            display: block;
+            font-size: 0.9em;
+        }
+
+        /* Projects */
+        .project-item {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e8eef5 100%);
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2a5298;
+        }
+
+        .project-item h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+        }
+
+        .project-company {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .project-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-item li {
+            color: #34495e;
+            padding: 6px 0;
+            line-height: 1.6;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95em;
+        }
+
+        .project-item li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1e3c72;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                border-radius: 0;
+            }
+            section {
+                page-break-inside: avoid;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            .header {
+                padding: 25px;
+            }
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .header-contact {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .job-header {
+                flex-direction: column;
+            }
+            .competencies-grid {
+                grid-template-columns: 1fr;
+            }
+            .tech-skills-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>KAMAL TYAGI</h1>
+            <div class="title">Assistant QA Manager | Quality Engineering Leader | Test Automation Architect</div>
+            <div class="header-contact">
+                <span>📧 mail2kamaltyagi@gmail.com</span>
+                <span>📱 +91-8826025852</span>
+                <span>📍 Noida, UP 201301</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Professional Summary -->
+            <div class="summary-section">
+                <h2>Professional Summary</h2>
+                <p>Seasoned <strong>Quality Engineering Leader with 15+ years of progressive experience</strong> driving enterprise-level test automation, designing scalable frameworks, and mentoring high-performing teams. Proven expertise in <strong>API/UI/Database automation</strong>, <strong>LLM and Agentic AI testing</strong>, <strong>Machine Learning validation</strong>, and <strong>Python development</strong>. Adept at establishing <strong>CI/CD quality pipelines</strong>, implementing <strong>quality governance frameworks</strong>, and delivering <strong>production-grade testing solutions</strong> in fast-paced, distributed environments.</p>
+                <div class="strengths">
+                    <strong>Core Strengths:</strong> Test Automation Architecture | AI-Assisted Testing (LLM/RAG/Agents) | Python Programming | WebdriverIO/Cypress/Playwright | API Automation | SQL Database Validation | GitHub/Jenkins CI/CD | Machine Learning Testing | Hybrid Framework Design | Global Team Leadership
+                </div>
+            </div>
+
+            <!-- Core Competencies -->
+            <section>
+                <h2>Core Competencies</h2>
+                <div class="competencies-grid">
+                    <div class="competency-card">
+                        <h3>🤖 AI & Advanced Testing</h3>
+                        <ul>
+                            <li>LLM/Agentic AI Testing</li>
+                            <li>Machine Learning Validation</li>
+                            <li>RAG Pipeline Testing</li>
+                            <li>Agent Evaluation Frameworks</li>
+                            <li>Vector Database Testing</li>
+                            <li>Safety Guardrails & Bias Detection</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>⚙️ Test Automation</h3>
+                        <ul>
+                            <li>Test Automation Architecture</li>
+                            <li>WebdriverIO & Cypress</li>
+                            <li>Playwright & Selenium</li>
+                            <li>BDD & Cucumber</li>
+                            <li>Hybrid Framework Design</li>
+                            <li>Framework Architecture</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>☁️ Cloud & DevOps</h3>
+                        <ul>
+                            <li>AWS & Azure Cloud</li>
+                            <li>GitHub Pipelines</li>
+                            <li>Jenkins & GitLab CI/CD</li>
+                            <li>Docker & Containerization</li>
+                            <li>Kubernetes Basics</li>
+                            <li>Cloud-based Test Execution</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>🐍 Programming & APIs</h3>
+                        <ul>
+                            <li>Python (Test Utilities)</li>
+                            <li>JavaScript/TypeScript</li>
+                            <li>Java & C#</li>
+                            <li>SQL Database Automation</li>
+                            <li>REST Assured & Postman</li>
+                            <li>API Contract Testing</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>👥 Leadership & Strategy</h3>
+                        <ul>
+                            <li>Quality Strategy & Governance</li>
+                            <li>Team Leadership & Mentoring</li>
+                            <li>Test Architecture Design</li>
+                            <li>Agile QA Transformation</li>
+                            <li>Risk Management</li>
+                            <li>Stakeholder Management</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>📊 Quality Management</h3>
+                        <ul>
+                            <li>Test Strategy Development</li>
+                            <li>Performance Testing</li>
+                            <li>Defect Management</li>
+                            <li>Quality Metrics & KPIs</li>
+                            <li>Process Improvement</li>
+                            <li>Compliance & Governance</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Professional Experience -->
+            <section>
+                <h2>Professional Experience</h2>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">Assistant QA Manager</div>
+                            <div class="company">Eurofins IT Solutions, Noida</div>
+                        </div>
+                        <div class="duration">Aug 2015 – Present</div>
+                    </div>
+                    <div class="role-subtitle">Leadership, Enterprise QA, Automation Architecture</div>
+
+                    <div class="experience-section-title">Strategic Quality Leadership & Governance</div>
+                    <ul>
+                        <li>Spearhead enterprise-level <strong>quality strategy and test automation architecture</strong> across multi-product portfolio</li>
+                        <li>Design and implement <strong>scalable, hybrid test automation frameworks</strong> (UI + API + Database) supporting complex SDLC phases</li>
+                        <li>Lead <strong>QA transformation initiatives</strong> establishing governance frameworks and quality metrics</li>
+                        <li>Drive <strong>continuous process improvement</strong>, reducing test cycle time by 40% through intelligent test prioritization</li>
+                    </ul>
+
+                    <div class="experience-section-title">Advanced Test Automation & Technical Excellence</div>
+                    <ul>
+                        <li>Architect and develop <strong>test automation frameworks for LLMs and agentic workflows</strong>, validating agent behavior and hallucinations</li>
+                        <li>Build comprehensive <strong>hybrid automation suites</strong> integrating UI (Selenium, BDD), API (REST Assured), and database (SQL) validations</li>
+                        <li>Implement <strong>CI/CD quality pipelines</strong> leveraging Jenkins, Azure DevOps, and GitHub Actions for real-time test execution</li>
+                        <li>Design and execute <strong>Python-based automation scripts</strong> for test utilities, validation tools, and workflow automation</li>
+                    </ul>
+
+                    <div class="experience-section-title">Team Leadership & Talent Development</div>
+                    <ul>
+                        <li>Lead and mentor <strong>high-performing QA teams (8+ engineers)</strong> across distributed geographies</li>
+                        <li>Conduct structured <strong>technical interviews, onboarding, and retention programs</strong> for top-tier QA talent</li>
+                        <li>Provide <strong>technical guidance and mentoring</strong> to automation engineers on testing methodologies and industry best practices</li>
+                    </ul>
+
+                    <div class="achievement-highlight">
+                        <strong>Key Achievements:</strong> Designed enterprise automation architecture achieving 85% test automation coverage | Reduced production defect escape rate by 45% | Improved release velocity by 35% | Successfully managed QA transformation for global product suite
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">Technical Lead – Software Quality Assurance (SQA)</div>
+                            <div class="company">Landis+Gyr, Noida</div>
+                        </div>
+                        <div class="duration">Jan 2011 – Aug 2015</div>
+                    </div>
+                    <div class="role-subtitle">Architecture, Automation Framework Design, Technical Leadership</div>
+
+                    <ul>
+                        <li>Architected <strong>scalable test automation frameworks</strong> for embedded systems and distributed applications</li>
+                        <li>Led <strong>automation script development</strong> using structured and behavior-driven approaches</li>
+                        <li>Designed <strong>API automation workflows</strong> integrating with backend systems for complex architectures</li>
+                        <li>Mentored automation engineers on <strong>framework design patterns and technical excellence</strong></li>
+                    </ul>
+
+                    <div class="achievement-highlight">
+                        <strong>Key Achievements:</strong> Built first-generation automation framework achieving 70% automation coverage in 18 months | Reduced customer-reported issues and improved Net Promoter Score (NPS)
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">Senior Test Engineer</div>
+                            <div class="company">NetCreativeMind Solutions Pvt. Ltd., New Delhi</div>
+                        </div>
+                        <div class="duration">2009 – 2011</div>
+                    </div>
+
+                    <ul>
+                        <li>Executed comprehensive <strong>functional, regression, and exploratory testing</strong> for enterprise applications</li>
+                        <li>Designed and maintained <strong>test cases, test data strategies, and defect management processes</strong> aligned with SDLC</li>
+                        <li>Performed <strong>API testing using Postman and REST clients</strong>, ensuring robust backend integration</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section>
+                <h2>Technical Skills & Tools</h2>
+                <div class="tech-skills-list">
+                    <div class="skill-category">
+                        <strong>🧪 Automation & Frameworks</strong>
+                        <p>Selenium, WebdriverIO, Cypress, Playwright, BDD, Cucumber, Gherkin, SpecFlow, TestNG, Maven, Testsigma</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>🔌 API Testing & Integration</strong>
+                        <p>REST Assured, Postman, SoapUI, API Contract Testing, OpenAPI/Swagger, GraphQL</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>🤖 AI & ML Testing</strong>
+                        <p>LLM Testing, Agentic AI, RAG Pipelines, Vector Databases (Pinecone, FAISS, Milvus), Agent Evaluation Frameworks, MCP Servers</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>💻 Programming Languages</strong>
+                        <p>Python, JavaScript, TypeScript, Java, C#</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>🗄️ Database & Data</strong>
+                        <p>SQL, Oracle, SQL Server, Complex Queries, Database Management, Data Integrity Testing</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>☁️ Cloud & CI/CD</strong>
+                        <p>AWS, Azure, GitHub Pipelines, Jenkins, GitLab CI/CD, Octopus Deploy, Docker, Kubernetes</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>⚡ Performance & Security</strong>
+                        <p>Performance Testing, Security Testing, Grafana, Prometheus, ELK Stack, Observability Tools</p>
+                    </div>
+                    <div class="skill-category">
+                        <strong>📱 Cloud-Based Testing</strong>
+                        <p>Sauce Labs, Cloud-based Test Execution, Cloud-native Infrastructure Testing</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Notable Projects -->
+            <section>
+                <h2>Notable Projects</h2>
+
+                <div class="project-item">
+                    <h3>ComLIMS Quotations Platform</h3>
+                    <div class="project-company">Eurofins Group Service Centre, Brussels</div>
+                    <p>Enterprise platform managing service-related data for Food, Clinical, and Pharma industries.</p>
+                    <ul>
+                        <li>Architected <strong>end-to-end test automation strategy</strong> with hybrid frameworks (UI, API, Database)</li>
+                        <li>Implemented <strong>BDD-based test scenarios</strong> using Cucumber/Gherkin for comprehensive feature coverage</li>
+                        <li>Built <strong>CI/CD quality pipelines</strong> enabling continuous test execution and release readiness validation</li>
+                        <li>Achieved <strong>88% automation coverage</strong> and <strong>40% faster release cycles</strong></li>
+                        <li>Conducted <strong>API contract testing and OpenAPI validation</strong> for seamless system integrations</li>
+                    </ul>
+                </div>
+
+                <div class="project-item">
+                    <h3>Account Data Management System (ADMS)</h3>
+                    <div class="project-company">Eurofins Group Service Centre, Brussels</div>
+                    <p>Enterprise CRM solution for secure customer data management and account optimization.</p>
+                    <ul>
+                        <li>Drove <strong>quality assurance initiatives</strong> for secure, compliant data management system</li>
+                        <li>Implemented <strong>hybrid automation frameworks</strong> (Selenium, REST Assured, SQL) for comprehensive testing</li>
+                        <li>Established <strong>data integrity validation workflows</strong> leveraging complex SQL queries</li>
+                        <li>Supported <strong>secure, scalable delivery</strong> through enhanced test planning and quality governance</li>
+                        <li>Managed <strong>QA operations for global releases</strong> ensuring regulatory compliance and data privacy</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section>
+                <h2>Education</h2>
+                <div class="education-item">
+                    <strong>Master of Computer Applications (MCA)</strong>
+                    <em>Punjab Technical University | 2009</em>
+                </div>
+                <div class="education-item">
+                    <strong>M.Sc. in Information Technology</strong>
+                    <em>Punjab Technical University | 2008</em>
+                </div>
+                <div class="education-item">
+                    <strong>B.Sc. in Science</strong>
+                    <em>CCS University | 2005</em>
+                </div>
+            </section>
+
+            <!-- Certifications -->
+            <section>
+                <h2>Professional Certifications & Credentials</h2>
+                <div class="cert-item">
+                    <strong>Strategic Management Certification</strong>
+                    <em>IIM Bangalore</em>
+                </div>
+                <div class="cert-item">
+                    <strong>DOEACC A Level Certified</strong>
+                </div>
+                <div class="cert-item">
+                    <strong>Advanced Python for QA Automation</strong>
+                </div>
+                <div class="cert-item">
+                    <strong>BDD & Cucumber Mastery</strong>
+                </div>
+            </section>
+
+            <!-- Key Competencies Summary -->
+            <section>
+                <h2>Key Competencies Summary</h2>
+                <div class="competencies-grid">
+                    <div class="competency-card">
+                        <h3>🎯 AI & Machine Learning</h3>
+                        <ul>
+                            <li>LLM Testing</li>
+                            <li>Agentic AI Validation</li>
+                            <li>RAG Pipeline Testing</li>
+                            <li>Agent Evaluation Frameworks</li>
+                            <li>Hallucination Detection</li>
+                            <li>Multi-Agent Systems</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>🔧 Advanced Automation</h3>
+                        <ul>
+                            <li>Test Architecture</li>
+                            <li>Framework Design Patterns</li>
+                            <li>Hybrid Frameworks</li>
+                            <li>WebdriverIO/Cypress</li>
+                            <li>BDD/Cucumber</li>
+                            <li>Performance Testing</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>🚀 DevOps & Cloud</h3>
+                        <ul>
+                            <li>AWS & Azure</li>
+                            <li>GitHub Pipelines</li>
+                            <li>Jenkins CI/CD</li>
+                            <li>Docker & Kubernetes</li>
+                            <li>Multi-Cloud Strategy</li>
+                            <li>Cloud Test Execution</li>
+                        </ul>
+                    </div>
+                    <div class="competency-card">
+                        <h3>👔 Leadership</h3>
+                        <ul>
+                            <li>Quality Strategy</li>
+                            <li>Team Leadership</li>
+                            <li>Test Architecture</li>
+                            <li>Agile QA</li>
+                            <li>Risk Management</li>
+                            <li>Stakeholder Mgmt</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Languages -->
+            <section>
+                <h2>Languages</h2>
+                <div class="competency-card">
+                    <ul>
+                        <li><strong>English:</strong> Fluent</li>
+                        <li><strong>Hindi:</strong> Native</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Additional Info -->
+            <section>
+                <h2>Additional Information</h2>
+                <div class="competency-card">
+                    <ul>
+                        <li><strong>Professional Affiliations:</strong> Active participant in global QA communities and industry forums</li>
+                        <li><strong>Learning Commitment:</strong> Continuous skill development in AI/LLM testing, advanced Python, and emerging automation technologies</li>
+                        <li><strong>Availability:</strong> Available for immediate engagement with competitive remuneration aligned with industry benchmarks</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>KAMAL TYAGI</strong> | Quality Engineering Leader | Test Automation Architect</p>
+            <p>mail2kamaltyagi@gmail.com | +91-8826025852 | Noida, Uttar Pradesh</p>
+        </div>
+    </div>
+</body>
+</html>
